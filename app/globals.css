@@ -1,0 +1,287 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
+  color: #1f2a1f;
+  background: #f5f3ee;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+main {
+  width: 100%;
+}
+
+.hero {
+  position: relative;
+  min-height: 72vh;
+  background-image: url("/images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 20, 12, 0.25),
+    rgba(10, 20, 12, 0.55)
+  );
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: #fff;
+  padding: 24px;
+  max-width: 900px;
+}
+
+.hero h1 {
+  margin: 0 0 16px;
+  font-size: 56px;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.hero p {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.8;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+.intro {
+  max-width: 900px;
+  margin: 44px auto 24px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.intro h2 {
+  margin: 0 0 14px;
+  font-size: 32px;
+  color: #294b35;
+}
+
+.intro p {
+  margin: 0;
+  line-height: 1.9;
+  font-size: 16px;
+}
+
+.filter-area {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 0 20px;
+  margin: 0 auto 28px;
+}
+
+.filter-btn {
+  border: 1px solid #8ea18f;
+  background: #fff;
+  color: #294b35;
+  padding: 9px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.filter-btn.active {
+  background: #294b35;
+  color: #fff;
+  border-color: #294b35;
+}
+
+.cards {
+  max-width: 1100px;
+  margin: 40 auto 56px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.card-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 18px;
+}
+
+.card-season {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #6a7f6d;
+}
+
+.card-body h3 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  line-height: 1.4;
+  color: #233525;
+}
+
+.card-desc {
+  margin: 0 0 14px;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.card-body p {
+  margin-top: 8px;
+}
+
+.contact {
+  background: #223126;
+  color: #fff;
+  text-align: center;
+  padding: 48px 20px;
+}
+
+.contact h2 {
+  margin: 0 0 14px;
+  font-size: 30px;
+}
+
+.contact p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 46vh;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .intro h2 {
+    font-size: 28px;
+  }
+
+  .card-image {
+    height: 210px;
+  }
+}
+
+.detail-btn {
+  margin-top: 14px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 999px;
+  background: #294b35;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.detail-btn:hover {
+  opacity: 0.9;
+}
+.cards {
+  max-width: 1100px;
+  margin: 40px auto 56px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+.card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 18px;
+}
+
+.detail-btn {
+  margin-top: 14px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 999px;
+  background: #294b35;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.detail-btn:hover {
+  opacity: 0.9;
+}
+
+.detail-box {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 12px;
+  background: #f3f6f2;
+}
+
+.contact {
+  background: #223126;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.contact h2 {
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+
+.contact p {
+  margin: 8px 0;
+  font-size: 16px;
+  line-height: 1.8;
+}
